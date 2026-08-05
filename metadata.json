@@ -1,0 +1,6 @@
+{
+  "name": "MemberHub",
+  "description": "Comprehensive Member & Organization Management App with Supabase Auth, Attendance, Notices, Events, Gallery, Help Desk & Admin Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
